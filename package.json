@@ -1,0 +1,21 @@
+{
+  "name": "uk-flood-watch",
+  "private": true,
+  "version": "1.0.0",
+  "description": "UK Flood Watch - situational awareness from the Environment Agency Flood Monitoring API (unclassified, open data)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/utils.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
